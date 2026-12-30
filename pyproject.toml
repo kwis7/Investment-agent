@@ -8,7 +8,7 @@ version = "0.2.2"
 description = "Build your own evidence-driven investment agent and research workbench"
 readme = "README.md"
 requires-python = ">=3.10"
-license = {text = "MIT"}
+license = {file = "LICENSE"}
 dependencies = []
 
 [project.scripts]

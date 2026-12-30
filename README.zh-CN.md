@@ -2,7 +2,7 @@
 
 ### 给自己搭一套投资研究工作台
 
-ThesisLedger 是一套开源的个人投资研究工作台，可以部署在自己的电脑上。你可以把整理好的公司资料、研究判断和估值假设放进本地工作区，之后对照新披露查看变化，并留下为什么修改观点的记录。研究流程由你安排；需要时，也可以另选一个自己熟悉的 AI Agent，配合工作台查找资料、核对口径、试算情景。
+ThesisLedger 是一套源码可见的个人投资研究工作台，可以部署在自己的电脑上。你可以把整理好的公司资料、研究判断和估值假设放进本地工作区，之后对照新披露查看变化，并留下为什么修改观点的记录。研究流程由你安排；需要时，也可以另选一个自己熟悉的 AI Agent，配合工作台查找资料、核对口径、试算情景。
 
 **怎么用好 AI Agent 来帮你投资？** 先把自己真正想弄明白的问题告诉它，也说清你熟悉什么、最不确定什么。让 Agent 沿着公司的经营过程找依据、查缺口、找反例、试算情景；再回到原始材料核对数据和出处。你的行业经验能帮你找到值得追问的地方；哪些解释站得住，还要看证据。新披露也可能让原来的判断需要重来。
 
@@ -174,4 +174,4 @@ python3 run.py benchmark
 python3 run.py evaluate
 ~~~
 
-继续阅读：[系统结构](docs/ARCHITECTURE.md) · [Agent 运行方式](docs/AGENT_RUNTIME.md) · [资料来源](docs/PROVENANCE.md) · [使用指南](docs/USER_GUIDE.zh-CN.md) · [参与开发](CONTRIBUTING.md) · [MIT 许可](LICENSE)
+继续阅读：[系统结构](docs/ARCHITECTURE.md) · [Agent 运行方式](docs/AGENT_RUNTIME.md) · [资料来源](docs/PROVENANCE.md) · [使用指南](docs/USER_GUIDE.zh-CN.md) · [参与开发](CONTRIBUTING.md) · [MITNC-1.0 (No Claude) 许可](LICENSE)

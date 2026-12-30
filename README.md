@@ -2,7 +2,7 @@
 
 ### Build your own investment research workbench
 
-ThesisLedger is an open-source personal investment research workbench that runs on your own machine. Put the company research you have prepared, your assumptions, and the evidence you have checked into a workspace you manage. When new disclosures appear, compare them with your earlier view and keep a record of why you changed it. Set up the research process around the questions you care about. When useful, work alongside an AI agent of your choice to find sources, check definitions, and test scenarios.
+ThesisLedger is a source-available personal investment research workbench that runs on your own machine. Put the company research you have prepared, your assumptions, and the evidence you have checked into a workspace you manage. When new disclosures appear, compare them with your earlier view and keep a record of why you changed it. Set up the research process around the questions you care about. When useful, work alongside an AI agent of your choice to find sources, check definitions, and test scenarios.
 
 **How can you use an AI agent to help you invest?** Begin with a question you really want to answer. Tell the agent what you already know and where your uncertainty lies. Ask it to follow the business from industry change to cash flow, find supporting and opposing evidence, and test scenarios. Then trace important figures back to original sources. Your experience helps decide where to look; the evidence tests the explanation; new facts may require a different view.
 
@@ -174,4 +174,4 @@ python3 run.py benchmark
 python3 run.py evaluate
 ~~~
 
-Read the [architecture](docs/ARCHITECTURE.md), [Agent runtime](docs/AGENT_RUNTIME.md), [provenance](docs/PROVENANCE.md), [user guide](docs/USER_GUIDE.md), [contributing guide](CONTRIBUTING.md), or [MIT license](LICENSE).
+Read the [architecture](docs/ARCHITECTURE.md), [Agent runtime](docs/AGENT_RUNTIME.md), [provenance](docs/PROVENANCE.md), [user guide](docs/USER_GUIDE.md), [contributing guide](CONTRIBUTING.md), or [MITNC-1.0 (No Claude)](LICENSE).
